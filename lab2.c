@@ -1,10 +1,10 @@
 #include <stdlib.h>
 #include <stdio.h>
 
-int function(int y){
-	y=y-2;
-	y=function(y);
-	return y;
+int function(int x){
+	x=x-2;
+	//x=function(x);
+	return x;
 }
 
 int main(){
@@ -14,7 +14,7 @@ int main(){
 		a=function(a);
 		i++;
 	}
-	printf("%d", i);
+	printf("%d\n", i);
 	return 0;	
 }
 
